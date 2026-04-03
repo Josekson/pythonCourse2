@@ -1,0 +1,3 @@
+import documentacao_funcao
+#import varias_linhas
+help(documentacao_funcao)

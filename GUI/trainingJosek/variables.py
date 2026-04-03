@@ -1,0 +1,14 @@
+from pathlib import Path
+
+CAMINHO_ROOT = Path(__file__).parent
+CAMINHO_ICON = CAMINHO_ROOT / 'files' / 'imagens.png'
+print(CAMINHO_ICON)
+
+
+PRIMARY_COLOR = '#1e81b0'
+DARKER_PRIMARY_COLOR = '#16658a'
+DARKEST_PRIMARY_COLOR = '#115270'
+
+BIG_FONT_SIZE = 40
+MEDIUM_FONT_SIZE = 24
+SMALL_FONT_SIZE = 18
